@@ -1,25 +1,25 @@
 {
-  "version": "2.1.7-rc1-eego_a4",
-  "tag": "v2.1.7-rc1-eego_a4",
+  "version": "2.1.8-rc1-eego_a4",
+  "tag": "v2.1.8-rc1-eego_a4",
   "environment": "eego_a4",
   "repository": "oreglio/CrossInkEego",
   "asset": "firmware-eego_a4.bin",
-  "firmwareBytes": 6122336,
-  "firmwareSha256": "5b5a043dea23273c181ee64739a81ebb80d939fd158bd835c8ebf94e31fa0596",
-  "elfSha256": "da95e4a9359ad50ef3e27035c67d93a2b4f41658bab6ab656dd7c52f72970807",
+  "firmwareBytes": 6122592,
+  "firmwareSha256": "785c5a6d755638ad74315ca3c53ae2d0dc8bb8d2bbd90b57bef19d232711c50a",
+  "elfSha256": "5bf22a1bf9688394b7c0363c377cad1346d4232cff27418838b350ca11bcabcd",
   "board": "eego_a4",
   "espChipId": 9,
   "otaSlotBytes": 6553600,
   "releaseDate": "2026-12-21",
-  "sourceCommit": "93135756d411796b8a6213a41fac21d21b32aed5",
-  "freeinkSdkCommit": "13101c482fb1b9d403f97e7f9806e0742ebabfa7",
-  "buildCommand": "CROSSINK_RELEASE_VERSION=2.1.7-rc1 pio run -e eego_a4 (with -fmacro-prefix-map, see docs/releases-and-ota.md)",
+  "sourceCommit": "3a439583259505b80e140a906484bcd060cc8ec3",
+  "freeinkSdkCommit": "28881e8c3525d7a4e7acdac2f7f27091416bf040",
+  "buildCommand": "CROSSINK_RELEASE_VERSION=2.1.8-rc1 pio run -e eego_a4 (with -fmacro-prefix-map, see docs/releases-and-ota.md)",
   "buildTools": {
     "pioarduino-core": "6.1.19"
   },
   "hardwareValidation": {
     "releaseBuildFlashed": false,
-    "note": "Beta. 2.1.5-rc1 runs on one EEGO A4. This build adds five CrossInk 2.1.0 fixes and is not yet run on a device."
+    "note": "Beta. 2.1.5-rc1 runs on one EEGO A4. This build changes the first screen refresh after a Quick Resume wake and is not yet run on a device."
   },
   "sourceDistributionExcludes": [
     "Infrastructure notes, planning and agent files, development notes, documentation images, project website, CI workflows and Python caches"
