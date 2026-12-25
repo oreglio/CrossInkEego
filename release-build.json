@@ -1,28 +1,28 @@
 {
-  "version": "2.1.9-eego_a4",
-  "tag": "v2.1.9-eego_a4",
+  "version": "2.2.0-rc1-eego_a4",
+  "tag": "v2.2.0-rc1-eego_a4",
   "environment": "eego_a4",
   "repository": "oreglio/CrossInkEego",
   "asset": "firmware-eego_a4.bin",
-  "firmwareBytes": 6127712,
-  "firmwareSha256": "0fcafc93181e736d8b698ee2621b23ade63843a673f3fa6383576f06f666b468",
-  "elfSha256": "66d4e4e186b4187f499f1bf8520d2da2a9d277b0985899a1d7f3165e8af1e182",
+  "firmwareBytes": 6160784,
+  "firmwareSha256": "0b9876c4c936307ad36942805dce8aef67b4d226e22d61b4d1ca8da1ac8c9ba0",
+  "elfSha256": "750dba6aa6b182f7cd37caa7d02d27744b400970ec94785288b0ded89347325d",
   "board": "eego_a4",
   "espChipId": 9,
   "otaSlotBytes": 6553600,
-  "releaseDate": "2026-12-22",
-  "sourceCommit": "d82f2b01a9dba2294f37a736090c1fe613dfb85e",
-  "freeinkSdkCommit": "28881e8c3525d7a4e7acdac2f7f27091416bf040",
-  "buildCommand": "CROSSINK_RELEASE_VERSION=2.1.9 pio run -e eego_a4 (with -fmacro-prefix-map, see docs/releases-and-ota.md)",
+  "releaseDate": "2026-12-25",
+  "sourceCommit": "a2178f338e59115b3464ba2ab6455e2b08687010",
+  "freeinkSdkCommit": "d1068bd64401e04472cbfc27364187378056fde1",
+  "buildCommand": "CROSSINK_RELEASE_VERSION=2.2.0-rc1 pio run -e eego_a4 (with -fmacro-prefix-map, see docs/releases-and-ota.md)",
   "buildTools": {
     "pioarduino-core": "6.1.19"
   },
   "hardwareValidation": {
     "releaseBuildFlashed": false,
-    "note": "2.1.8-rc1, the same firmware without the sync fix, runs on one EEGO A4. The sync fix is covered by native tests and simulator scenarios against a local server; this image is not yet run on a device."
+    "note": "Beta. 2.1.9 runs on one EEGO A4. This build merges CrossInk 2.2.0 (release candidate) and a newer FreeInk SDK; it passes the simulator smoke test and is not yet run on a device."
   },
   "sourceDistributionExcludes": [
     "Infrastructure notes, planning and agent files, development notes, documentation images, project website, CI workflows and Python caches"
   ],
-  "prerelease": false
+  "prerelease": true
 }
